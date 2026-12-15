@@ -7,6 +7,11 @@ module.exports = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        "look-sans": ["var(--font-look-sans)", "ui-sans-serif", "system-ui", "sans-serif"],
+        "look-serif": ["var(--font-look-serif)", "ui-serif", "Georgia", "serif"],
+        "look-mono": ["var(--font-look-mono)", "ui-monospace", "monospace"],
+      },
       backgroundImage: {
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
         "gradient-conic":

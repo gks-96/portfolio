@@ -83,6 +83,7 @@ export const projectsData = [
       "Contributed to Open Source software, MeTILDA that researchers can use to study and preserve endangered languages like Blackfoot",
     tags: ["React", "Python", "Django", "PostgreSQL", "Firebase","Heroku"],
     imageUrl: metilda,
+    url: "https://github.com/metilda-uw/metilda",
   },
   {
     title: "NASA's Wildfire Climate Tech Challenge",
@@ -90,6 +91,7 @@ export const projectsData = [
       "Proposed a solution to better manage wildfire by analyzing the region terrain which reduced the effective response time",
     tags: ["Python", "FIRMS", "WorldWind"],
     imageUrl: nasaImg,
+    url: "https://www.nasa-climate-tech.org/wildfires/home",
   },
   {
     title: "Portfolio",
@@ -97,6 +99,7 @@ export const projectsData = [
       "Personal portfolio project",
     tags: ["Framer", "Next.js", "React", "Tailwind", "Vercel"],
     imageUrl: portfolioImg,
+    url: "https://github.com/gks-96/portfolio",
   },
 ] as const;
 
